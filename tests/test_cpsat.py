@@ -77,3 +77,117 @@ def test_cpsat_counts_supervisor_group_breaks_across_days() -> None:
 	assert report.valid
 	assert report.evaluation is not None
 	assert report.evaluation.as_vector() == (10, 0, 2, 2, 1)
+
+
+def _three_teachers(availability: Availability, cap: int = 2) -> tuple[Teacher, ...]:
+	return (
+		Teacher.build("supervisor", {"ai"}, (), cap, availability),
+		Teacher.build("president", {"ai"}, {Role.PRESIDENT}, cap, availability),
+		Teacher.build("examiner", {"ai"}, {Role.EXAMINER}, cap, availability),
+	)
+
+
+def test_cpsat_rejects_structurally_invalid_instance() -> None:
+	availability = Availability({0: frozenset({0}), 1: frozenset({0})})
+	instance = Instance(
+		instance_id="bad-periods",
+		size=InstanceSize.DEMO,
+		seed=0,
+		days=2,
+		slots_per_day=1,
+		predefence_days=(1,),
+		final_defence_days=(0,),
+		domains=("ai",),
+		teachers=_three_teachers(availability),
+		rooms=(Room("room", 1, availability),),
+		students=(Student("student", "ai", "supervisor", False, availability),),
+	)
+
+	report = CPSATSolver().solve_with_report(instance)
+
+	assert report.status is CPSATStatus.INVALID_INSTANCE
+	assert not report.valid
+	assert len(report.solution) == 0
+
+
+def test_cpsat_reports_student_without_admissible_assignment() -> None:
+	availability = Availability({0: frozenset({0}), 1: frozenset({0})})
+	instance = Instance(
+		instance_id="no-candidate",
+		size=InstanceSize.DEMO,
+		seed=0,
+		days=2,
+		slots_per_day=1,
+		predefence_days=(0,),
+		final_defence_days=(1,),
+		domains=("ai",),
+		teachers=_three_teachers(availability),
+		rooms=(Room("room", 1, availability),),
+		students=(Student("ghost", "ai", "supervisor", False, Availability.empty()),),
+	)
+
+	report = CPSATSolver().solve_with_report(instance)
+
+	assert report.status is CPSATStatus.INFEASIBLE
+	assert any("ghost" in message for message in report.messages)
+
+
+def test_cpsat_respects_room_daily_cap() -> None:
+	availability = Availability({0: frozenset({0, 1}), 1: frozenset({0, 1})})
+	rooms = (
+		Room("room_a", 1, Availability({1: frozenset({0, 1})})),
+		Room("room_b", 1, Availability({1: frozenset({0, 1})})),
+	)
+	students = (
+		Student("student_a", "ai", "supervisor", True, availability),
+		Student("student_b", "ai", "supervisor", True, availability),
+	)
+	instance = Instance(
+		instance_id="room-cap",
+		size=InstanceSize.DEMO,
+		seed=0,
+		days=2,
+		slots_per_day=2,
+		predefence_days=(0,),
+		final_defence_days=(1,),
+		domains=("ai",),
+		teachers=_three_teachers(availability),
+		rooms=rooms,
+		students=students,
+	)
+
+	report = CPSATSolver().solve_with_report(instance)
+
+	assert report.status is CPSATStatus.OPTIMAL
+	assert report.valid
+	finals = [s for s in report.solution if s.phase is Phase.FINAL]
+	assert len(finals) == 2
+	assert {s.room_id for s in finals} == {"room_a", "room_b"}
+
+
+def test_cpsat_warm_start_keeps_a_valid_solution() -> None:
+	availability = Availability({0: frozenset({0, 1}), 1: frozenset({0, 1})})
+	instance = Instance(
+		instance_id="warm-start",
+		size=InstanceSize.DEMO,
+		seed=0,
+		days=2,
+		slots_per_day=2,
+		predefence_days=(0,),
+		final_defence_days=(1,),
+		domains=("ai",),
+		teachers=_three_teachers(availability),
+		rooms=(Room("room", 2, Availability({1: frozenset({0, 1})})),),
+		students=(Student("student", "ai", "supervisor", True, availability),),
+	)
+	first = CPSATSolver().solve_with_report(instance)
+	assert first.valid
+
+	second = CPSATSolver().solve_with_report(instance, warm_start=first.solution)
+
+	assert second.status is CPSATStatus.OPTIMAL
+	assert second.valid
+	assert second.evaluation is not None and first.evaluation is not None
+	assert second.evaluation.as_vector() == first.evaluation.as_vector()
+	assert second.objective_value is not None
+	assert second.gap == 0.0
