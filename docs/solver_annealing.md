@@ -64,7 +64,26 @@ peuvent différer, sauf avec `max_iterations`.
 | large_01 | 453 | 382 | **332** |
 
 Pour comparaison, CP-SAT avec warm start, 8 cœurs et 120 s atteint 50 sur
-`small_01`. Résultats complets : `results/official_seed0/report.md`.
+`small_01`.
+
+**Campagne sur les 30 instances officielles** (graine 0, 60 s, 1 thread ;
+médianes, `results/official_seed0/report.md`) : 30/30 valides, 58 s au plus.
+
+| taille | méthode | O1 présence | O2 attente | O3 écart charge | O4 ruptures | O5 binômes |
+|---|---|---|---|---|---|---|
+| small | recherche locale | 45,5 | 3,5 | 8 | 9 | 6,5 |
+| small | recuit | **29,5** | **0,5** | 8,5 | **2** | **5** |
+| medium | recherche locale | 118,5 | 10 | 11,5 | 30,5 | 16 |
+| medium | recuit | **94,5** | **3** | 12 | **19** | 15 |
+| large | recherche locale | 276,5 | 19,5 | 13 | 83 | 28 |
+| large | recuit | **243** | **17** | 16,5 | **63** | 33 |
+
+Face à Greedy, le recuit améliore O1 et O4 sur les 30 instances, O2 sur 28.
+**Compromis :** il dégrade O3 (19 instances sur 30) et O5 (15 sur 30), surtout
+sur les grandes instances. C'est l'effet de la somme à poids égaux, où O1 pèse
+le plus : regrouper les présences charge davantage certains enseignants et
+multiplie les binômes. Une autre pondération (ou un ordre lexicographique)
+changerait ce compromis.
 
 ## Tests
 

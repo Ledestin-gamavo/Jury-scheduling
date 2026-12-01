@@ -26,7 +26,8 @@ v4.0 fait foi.
 python scripts/migrate_instances.py data/raw/instances_originales data/processed/instances_v4
 
 # 2. Résolution par chaque solveur (graine 0, budget 60 s)
-python scripts/run_benchmarks.py --manifest data/processed/instances_v4/manifest.json     --methods greedy local_search cpsat hybrid --seeds 0 --output results/official_seed0
+python scripts/run_benchmarks.py --manifest data/processed/instances_v4/manifest.json \
+    --methods greedy local_search annealing cpsat hybrid --seeds 0 --output results/official_seed0
 
 # 3. Conversion 3.0 + contrôle plateforme/officiel -> data/platform/
 python scripts/visualizer.py pack results/official_seed0
@@ -39,7 +40,7 @@ python scripts/visualizer.py serve          # http://127.0.0.1:8765/visualiseur.
 
 ```
 instances/<id>.json                                 instance 3.0 (une par instance officielle)
-solutions/<solveur>/<id>__<solveur>__seed0.json     solution 3.0 (greedy, local_search, cpsat, hybrid)
+solutions/<solveur>/<id>__<solveur>__seed0.json     solution 3.0 (greedy, local_search, annealing, cpsat, hybrid)
 INDEX.md                                            verdicts officiel et plateforme, O1–O5, temps
 ```
 
