@@ -18,7 +18,7 @@ Les métriques viennent du validateur officiel appliqué au fichier exporté ; e
 | cpsat | large | 10 | 0 | 0% | 0/10 |
 | hybrid | small | 10 | 10 | 100% | 10/10 |
 | hybrid | medium | 10 | 8 | 80% | 8/10 |
-| hybrid | large | 10 | 6 | 60% | 6/10 |
+| hybrid | large | 10 | 10 | 100% | 10/10 |
 
 ## 2. Temps et qualité (médiane [min–max], exécutions valides)
 
@@ -33,9 +33,9 @@ Les métriques viennent du validateur officiel appliqué au fichier exporté ; e
 | cpsat | small | 1 | 60.099 | 44 | 16 | 6 | 12 | 11 |
 | cpsat | medium | 0 | — | — | — | — | — | — |
 | cpsat | large | 0 | — | — | — | — | — | — |
-| hybrid | small | 10 | 48.705 [48.434–49.080] | 45.5 [31–54] | 3.5 [0–8] | 8 [6–10] | 9 [2–15] | 6.5 [5–9] |
-| hybrid | medium | 8 | 53.573 [47.468–59.630] | 118.5 [101–143] | 10 [7–21] | 12 [7–14] | 34.5 [25–49] | 16 [11–19] |
-| hybrid | large | 6 | 57.701 [55.519–58.783] | 263.5 [240–302] | 19.5 [10–55] | 13 [10–16] | 78 [70–106] | 27 [25–28] |
+| hybrid | small | 10 | 46.336 [46.082–46.839] | 45.5 [31–54] | 3.5 [0–8] | 8 [6–10] | 9 [2–15] | 6.5 [5–9] |
+| hybrid | medium | 8 | 48.891 [46.233–53.895] | 112.5 [90–131] | 9 [7–21] | 11.5 [8–14] | 30 [21–49] | 15.5 [11–18] |
+| hybrid | large | 10 | 57.325 [53.495–58.809] | 280.5 [232–306] | 19.5 [10–55] | 13 [10–17] | 83 [70–109] | 27.5 [25–32] |
 
 ## 3. Détail par instance
 
@@ -131,36 +131,36 @@ Les métriques viennent du validateur officiel appliqué au fichier exporté ; e
 | cpsat | large_08 | 0/1 | time_limit_exceeded | 61.613 | — | — | — | — | — |
 | cpsat | large_09 | 0/1 | time_limit_exceeded | 61.866 | — | — | — | — | — |
 | cpsat | large_10 | 0/1 | time_limit_exceeded | 61.623 | — | — | — | — | — |
-| hybrid | small_01 | 1/1 | valid | 48.688 | 31 | 3 | 8 | 5 | 5 |
-| hybrid | small_02 | 1/1 | valid | 48.435 | 36 | 2 | 8 | 7 | 5 |
-| hybrid | small_03 | 1/1 | valid | 48.434 | 40 | 3 | 6 | 6 | 7 |
-| hybrid | small_04 | 1/1 | valid | 48.628 | 44 | 0 | 9 | 11 | 6 |
-| hybrid | small_05 | 1/1 | valid | 48.636 | 34 | 2 | 8 | 2 | 6 |
-| hybrid | small_06 | 1/1 | valid | 48.722 | 48 | 4 | 9 | 10 | 8 |
-| hybrid | small_07 | 1/1 | valid | 48.910 | 50 | 7 | 10 | 11 | 6 |
-| hybrid | small_08 | 1/1 | valid | 49.080 | 54 | 7 | 9 | 14 | 7 |
-| hybrid | small_09 | 1/1 | valid | 48.786 | 49 | 7 | 7 | 15 | 9 |
-| hybrid | small_10 | 1/1 | valid | 48.832 | 47 | 8 | 8 | 8 | 7 |
-| hybrid | medium_01 | 0/1 | time_limit_exceeded | 61.580 | — | — | — | — | — |
-| hybrid | medium_02 | 1/1 | valid | 59.630 | 116 | 7 | 12 | 25 | 16 |
-| hybrid | medium_03 | 1/1 | valid | 52.735 | 101 | 15 | 12 | 31 | 11 |
-| hybrid | medium_04 | 1/1 | valid | 55.772 | 109 | 9 | 8 | 30 | 15 |
-| hybrid | medium_05 | 1/1 | valid | 51.561 | 109 | 9 | 11 | 26 | 16 |
-| hybrid | medium_06 | 0/1 | time_limit_exceeded | 60.727 | — | — | — | — | — |
-| hybrid | medium_07 | 1/1 | valid | 47.468 | 131 | 21 | 13 | 45 | 18 |
-| hybrid | medium_08 | 1/1 | valid | 55.677 | 121 | 11 | 12 | 38 | 19 |
-| hybrid | medium_09 | 1/1 | valid | 50.915 | 143 | 14 | 7 | 38 | 16 |
-| hybrid | medium_10 | 1/1 | valid | 54.410 | 129 | 8 | 14 | 49 | 16 |
-| hybrid | large_01 | 1/1 | valid | 57.701 | 244 | 20 | 13 | 77 | 28 |
-| hybrid | large_02 | 1/1 | valid | 58.783 | 240 | 11 | 15 | 73 | 25 |
-| hybrid | large_03 | 1/1 | valid | 55.519 | 267 | 19 | 16 | 79 | 25 |
-| hybrid | large_04 | 1/1 | valid | 57.949 | 260 | 10 | 10 | 70 | 27 |
-| hybrid | large_05 | 0/1 | time_limit_exceeded | 61.164 | — | — | — | — | — |
-| hybrid | large_06 | 1/1 | valid | 56.045 | 294 | 24 | 11 | 89 | 27 |
-| hybrid | large_07 | 0/1 | time_limit_exceeded | 61.385 | — | — | — | — | — |
-| hybrid | large_08 | 0/1 | time_limit_exceeded | 61.235 | — | — | — | — | — |
-| hybrid | large_09 | 1/1 | valid | 57.702 | 302 | 55 | 13 | 106 | 28 |
-| hybrid | large_10 | 0/1 | time_limit_exceeded | 61.375 | — | — | — | — | — |
+| hybrid | small_01 | 1/1 | valid | 46.839 | 31 | 3 | 8 | 5 | 5 |
+| hybrid | small_02 | 1/1 | valid | 46.117 | 36 | 2 | 8 | 7 | 5 |
+| hybrid | small_03 | 1/1 | valid | 46.082 | 40 | 3 | 6 | 6 | 7 |
+| hybrid | small_04 | 1/1 | valid | 46.245 | 44 | 0 | 9 | 11 | 6 |
+| hybrid | small_05 | 1/1 | valid | 46.186 | 34 | 2 | 8 | 2 | 6 |
+| hybrid | small_06 | 1/1 | valid | 46.322 | 48 | 4 | 9 | 10 | 8 |
+| hybrid | small_07 | 1/1 | valid | 46.412 | 50 | 7 | 10 | 11 | 6 |
+| hybrid | small_08 | 1/1 | valid | 46.351 | 54 | 7 | 9 | 14 | 7 |
+| hybrid | small_09 | 1/1 | valid | 46.369 | 49 | 7 | 7 | 15 | 9 |
+| hybrid | small_10 | 1/1 | valid | 46.604 | 47 | 8 | 8 | 8 | 7 |
+| hybrid | medium_01 | 1/1 | valid | 46.233 | 90 | 12 | 11 | 21 | 11 |
+| hybrid | medium_02 | 1/1 | valid | 51.343 | 116 | 7 | 12 | 25 | 16 |
+| hybrid | medium_03 | 1/1 | valid | 48.687 | 101 | 15 | 12 | 31 | 11 |
+| hybrid | medium_04 | 1/1 | valid | 53.895 | 109 | 9 | 8 | 30 | 15 |
+| hybrid | medium_05 | 1/1 | valid | 49.095 | 109 | 9 | 11 | 26 | 16 |
+| hybrid | medium_06 | 1/1 | valid | 48.439 | 128 | 9 | 8 | 30 | 15 |
+| hybrid | medium_07 | 1/1 | valid | 47.179 | 131 | 21 | 13 | 45 | 18 |
+| hybrid | medium_08 | 0/1 | time_limit_exceeded | 67.086 | — | — | — | — | — |
+| hybrid | medium_09 | 0/1 | time_limit_exceeded | 62.980 | — | — | — | — | — |
+| hybrid | medium_10 | 1/1 | valid | 51.472 | 129 | 8 | 14 | 49 | 16 |
+| hybrid | large_01 | 1/1 | valid | 53.495 | 244 | 20 | 13 | 77 | 28 |
+| hybrid | large_02 | 1/1 | valid | 56.782 | 240 | 11 | 15 | 73 | 25 |
+| hybrid | large_03 | 1/1 | valid | 53.810 | 267 | 19 | 16 | 79 | 25 |
+| hybrid | large_04 | 1/1 | valid | 56.368 | 260 | 10 | 10 | 70 | 27 |
+| hybrid | large_05 | 1/1 | valid | 58.809 | 232 | 15 | 15 | 74 | 29 |
+| hybrid | large_06 | 1/1 | valid | 54.216 | 294 | 24 | 11 | 89 | 27 |
+| hybrid | large_07 | 1/1 | valid | 58.367 | 302 | 32 | 17 | 87 | 27 |
+| hybrid | large_08 | 1/1 | valid | 58.796 | 306 | 20 | 11 | 109 | 32 |
+| hybrid | large_09 | 1/1 | valid | 57.869 | 302 | 55 | 13 | 107 | 28 |
+| hybrid | large_10 | 1/1 | valid | 58.012 | 303 | 19 | 10 | 90 | 32 |
 
 ## 4. Comparaison à la référence `greedy`
 
@@ -170,7 +170,7 @@ Par instance, médiane des exécutions valides de chaque méthode. Format : amé
 |---|---|---|---|---|---|---|
 | local_search | 30 | 29/1/0 | 28/1/1 | 9/16/5 | 26/3/1 | 3/8/19 |
 | cpsat | 1 | 0/0/1 | 0/0/1 | 1/0/0 | 0/0/1 | 0/0/1 |
-| hybrid | 24 | 23/1/0 | 22/1/1 | 6/15/3 | 20/3/1 | 2/7/15 |
+| hybrid | 28 | 27/1/0 | 26/1/1 | 8/15/5 | 24/3/1 | 3/8/17 |
 
 ## 5. Exécutions non valides
 
@@ -186,13 +186,11 @@ Par instance, médiane des exécutions valides de chaque méthode. Format : amé
 | cpsat | small_09 | 0 | no_valid_solution | unknown |  |
 | cpsat | small_10 | 0 | no_valid_solution | unknown |  |
 | cpsat | medium_01 | 0 | time_limit_exceeded | unknown |  |
-| hybrid | medium_01 | 0 | time_limit_exceeded | completed |  |
 | cpsat | medium_02 | 0 | time_limit_exceeded | unknown |  |
 | cpsat | medium_03 | 0 | time_limit_exceeded | unknown |  |
 | cpsat | medium_04 | 0 | time_limit_exceeded | unknown |  |
 | cpsat | medium_05 | 0 | time_limit_exceeded | unknown |  |
 | cpsat | medium_06 | 0 | time_limit_exceeded | unknown |  |
-| hybrid | medium_06 | 0 | time_limit_exceeded | completed |  |
 | cpsat | medium_07 | 0 | time_limit_exceeded | unknown |  |
 | cpsat | medium_08 | 0 | time_limit_exceeded | unknown |  |
 | cpsat | medium_09 | 0 | time_limit_exceeded | unknown |  |
@@ -202,12 +200,10 @@ Par instance, médiane des exécutions valides de chaque méthode. Format : amé
 | cpsat | large_03 | 0 | time_limit_exceeded | unknown |  |
 | cpsat | large_04 | 0 | time_limit_exceeded | unknown |  |
 | cpsat | large_05 | 0 | time_limit_exceeded | unknown |  |
-| hybrid | large_05 | 0 | time_limit_exceeded | completed |  |
 | cpsat | large_06 | 0 | time_limit_exceeded | unknown |  |
 | cpsat | large_07 | 0 | time_limit_exceeded | unknown |  |
-| hybrid | large_07 | 0 | time_limit_exceeded | completed |  |
 | cpsat | large_08 | 0 | time_limit_exceeded | unknown |  |
-| hybrid | large_08 | 0 | time_limit_exceeded | completed |  |
 | cpsat | large_09 | 0 | time_limit_exceeded | unknown |  |
 | cpsat | large_10 | 0 | time_limit_exceeded | unknown |  |
-| hybrid | large_10 | 0 | time_limit_exceeded | completed |  |
+| hybrid | medium_08 | 0 | time_limit_exceeded | completed |  |
+| hybrid | medium_09 | 0 | time_limit_exceeded | completed |  |
