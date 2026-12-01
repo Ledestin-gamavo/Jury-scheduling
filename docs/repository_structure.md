@@ -69,6 +69,7 @@ Jury-scheduling/
 │   │   ├── greedy/
 │   │   ├── cpsat/
 │   │   ├── local_search/
+│   │   ├── annealing/          # recuit simulé
 │   │   └── hybrid/
 │   ├── generation/             # générateur d'instances
 │   ├── benchmarking/           # campaign.py (protocole), campaign_report.py

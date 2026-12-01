@@ -81,7 +81,7 @@ print(official_validate_files("data/generated/instances/small_balanced_01.json",
 | `src/preprocessing` | disponibilités, binômes admissibles, migration 3.0 → 4.0 |
 | `src/validation` | validateur interne (H1–H21) et accès au validateur officiel |
 | `src/metrics` | critères O1–O5 |
-| `src/solvers` | `greedy`, `local_search`, `cpsat`, `hybrid` |
+| `src/solvers` | `greedy`, `local_search`, `annealing`, `cpsat`, `hybrid` |
 | `src/generation` | générateur d'instances solvables par construction |
 | `src/benchmarking` | campagne conforme au protocole et rapports |
 | `src/exporters`, `src/visualization` | JSON/CSV, conversion pour la plateforme, figures |
@@ -95,6 +95,8 @@ print(official_validate_files("data/generated/instances/small_balanced_01.json",
 - [docs/cop_formulation.md](docs/cop_formulation.md) : modèle formel et représentation CP-SAT
 - [docs/metrics_definition.md](docs/metrics_definition.md) : définitions exactes des critères
 - [docs/solver_greedy.md](docs/solver_greedy.md) : méthode de référence et premiers résultats
+- [docs/solver_annealing.md](docs/solver_annealing.md) : recuit simulé (meilleurs résultats actuels)
+- [docs/visualizer_platform.md](docs/visualizer_platform.md) : tests sur la plateforme du cours
 - [docs/experimentation_protocol.md](docs/experimentation_protocol.md) : protocole et journal
 - [docs/instance_generation.md](docs/instance_generation.md) : générateur
 - [docs/current_progress.md](docs/current_progress.md) : état d'avancement

@@ -1,7 +1,7 @@
 """Campagne finale : toutes les méthodes sur toutes les instances d'un manifeste.
 
 Raccourci de ``run_benchmarks.py`` avec les paramètres figés du protocole
-(graines 0–4, budget 60 s, 1 thread, méthodes greedy, local_search, cpsat et hybrid).
+(graines 0–4, budget 60 s, 1 thread, méthodes greedy, local_search, annealing, cpsat et hybrid).
 
 Prérequis : instances migrées par
 ``python scripts/migrate_instances.py data/raw/instances_originales data/processed/instances_v4``.
@@ -38,6 +38,7 @@ def main() -> int:
         "--methods",
         "greedy",
         "local_search",
+        "annealing",
         "cpsat",
         "hybrid",
         "--seeds",

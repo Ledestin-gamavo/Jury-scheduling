@@ -274,11 +274,55 @@ def _run_hybrid(
     )
 
 
+FINAL_MARGIN_SECONDS = 2.0
+"""Temps réservé, dans le budget, à la validation finale d'une métaheuristique."""
+
+
+def _run_annealing(
+    instance: Instance, seed: int, budget: float, config: CampaignConfig
+) -> MethodOutcome:
+    """Greedy puis recuit simulé sur tout le budget restant."""
+    from solvers.annealing import AnnealingConfig, AnnealingSolver
+    from solvers.greedy import GreedyConfig, GreedySolver
+
+    started = time.perf_counter()
+    context = build_preprocessing(instance, prune_unavailable_teachers=True)
+    greedy = GreedySolver(
+        GreedyConfig(random_seed=seed, time_limit_seconds=budget)
+    ).solve_with_report(instance, context=context)
+    built = time.perf_counter()
+    if not greedy.valid:
+        return MethodOutcome(
+            greedy.solution, f"initial_{greedy.status.value}", built - started, 0.0
+        )
+    remaining = budget - (built - started) - FINAL_MARGIN_SECONDS
+    if remaining <= 0:
+        return MethodOutcome(greedy.solution, "time_limit", built - started, 0.0, built - started)
+    report = AnnealingSolver(
+        AnnealingConfig(random_seed=seed, time_limit_seconds=remaining)
+    ).improve_with_report(instance, greedy.solution, context=context)
+    ended = time.perf_counter()
+    return MethodOutcome(
+        solution=report.solution,
+        status=report.status.value,
+        construction_seconds=built - started,
+        search_seconds=ended - built,
+        first_valid_seconds=built - started,
+        details={
+            "accepted": report.accepted,
+            "accepted_worse": report.accepted_worse,
+            "new_best": report.new_best,
+            "restarts": report.restarts,
+        },
+    )
+
+
 METHODS: dict[str, MethodFn] = {
     "greedy": _run_greedy,
     "local_search": _run_local_search,
     "cpsat": _run_cpsat,
     "hybrid": _run_hybrid,
+    "annealing": _run_annealing,
 }
 """Registre des méthodes comparables sous le même protocole."""
 
