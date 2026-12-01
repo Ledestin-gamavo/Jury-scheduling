@@ -34,6 +34,7 @@ Le module est léger : il réutilise les contrôles et la construction de
 
 from __future__ import annotations
 
+import time
 from dataclasses import dataclass
 from random import Random
 
@@ -96,6 +97,7 @@ class RepairOperator:
         solution: Solution,
         *,
         context: PreprocessingContext | None = None,
+        deadline: float | None = None,
     ) -> RepairResult:
         """Répare un planning.
 
@@ -107,6 +109,8 @@ class RepairOperator:
             solution: Planning à réparer (complet ou non, valide ou non).
             context: Contexte de pré-traitement déjà construit (facultatif ;
                 construit avec filtrage des enseignants sans disponibilité si absent).
+            deadline: Échéance absolue (``time.perf_counter()``) au-delà de
+                laquelle aucun nouveau tour d'éviction n'est lancé.
 
         Returns:
             Le résultat de réparation.
@@ -135,6 +139,7 @@ class RepairOperator:
             pending
             and iterations < self._config.max_repair_iterations
             and self._config.repair_eviction_size > 0
+            and (deadline is None or time.perf_counter() < deadline)
         ):
             iterations += 1
             victims = self._choose_victims(instance, builder, state, pending, rng)

@@ -63,15 +63,32 @@ CP-SAT permet :
 
 La formulation du modèle est décrite dans :
 
-```text
-constraints_catalog.md
+- [constraints_catalog.md](constraints_catalog.md) : contraintes H0–H21 et objectifs O1–O5 ;
+- [cop_formulation.md](cop_formulation.md) : modèle formel et représentation CP-SAT (section 5).
 
-cop_formulation.md
+**Budget.** `time_limit_seconds` couvre la construction du modèle **et** la
+recherche : seul le temps restant après la construction est passé au moteur
+(`max_time_in_seconds`). Si la construction consomme tout le budget, le statut
+est `UNKNOWN`, avec le message « Budget épuisé pendant la construction du modèle ».
+La construction vérifie l'échéance au fil de l'eau (`budget.check_deadline`) :
+elle s'interrompt au lieu de dépasser le budget.
 
-mathematical_model.md
-```
+**Taille mesurée sur les instances officielles** (représentation énumérée,
+après suppression de deux boucles quadratiques dans `constraints.py` et
+`objectives.py`) :
 
-Le solveur implémentera directement cette formulation.
+| instance | variables | contraintes | construction |
+|---|---|---|---|
+| small_01 | 29 064 | 58 630 | 1,0 s |
+| medium_01 | 316 175 | 451 578 | 12 s (183 s avant correction) |
+| large_01 | 6 360 608 | 7 593 887 | 314 s : impossible dans 60 s |
+
+Conséquence (campagne `results/official_seed0`, 60 s, 1 thread) : CP-SAT seul
+trouve une solution valide sur 1 petite instance sur 10, aucune sur les
+moyennes et grandes. Il ne sert utilement qu'à l'intérieur de l'hybride, en
+partant de la solution de la recherche locale. Le passage aux grandes
+instances demande soit le modèle compact `y, x, w` de
+[cop_formulation.md](cop_formulation.md), soit une LNS (sous-problèmes CP-SAT).
 
 ---
 

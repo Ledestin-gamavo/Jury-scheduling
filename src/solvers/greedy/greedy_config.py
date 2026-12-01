@@ -74,6 +74,9 @@ class GreedyConfig:
         weight_presence_days: Poids d'un nouveau jour de présence d'enseignant.
         weight_idle_slots: Poids d'un créneau creux supplémentaire.
         weight_group_breaks: Poids d'une rupture de groupe d'encadrant.
+        time_limit_seconds: Budget mural de la résolution (construction et
+            réparation), en secondes, ou ``None`` (aucune limite). La
+            réparation s'arrête dès que l'échéance est atteinte.
 
     Raises:
         ValueError: Si un paramètre a un type ou une valeur invalide.
@@ -90,10 +93,19 @@ class GreedyConfig:
     weight_presence_days: float = 1.0
     weight_idle_slots: float = 1.0
     weight_group_breaks: float = 2.0
+    time_limit_seconds: float | None = 60.0
 
     def __post_init__(self) -> None:
         if isinstance(self.random_seed, bool) or not isinstance(self.random_seed, int):
             raise ValueError(f"random_seed doit être un entier, reçu {self.random_seed!r}")
+        limit = self.time_limit_seconds
+        if limit is not None and (
+            isinstance(limit, bool)
+            or not isinstance(limit, (int, float))
+            or not math.isfinite(limit)
+            or limit <= 0
+        ):
+            raise ValueError(f"time_limit_seconds doit être > 0 ou None, reçu {limit!r}")
         for name in _FLAG_FIELDS:
             value = getattr(self, name)
             if not isinstance(value, bool):

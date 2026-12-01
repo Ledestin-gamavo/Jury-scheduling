@@ -11,6 +11,7 @@ from core.instance import Instance
 from ortools.sat.python import cp_model
 
 from metrics.evaluate import DEFAULT_WEIGHTS, METRIC_NAMES
+from .budget import check_deadline
 from .variables import CPSATVariables
 
 
@@ -25,7 +26,7 @@ def _or_equivalence(
         return
     for literal in literals:
         model.Add(target >= literal)
-    model.Add(target <= sum(literals))
+    model.Add(target <= cp_model.LinearExpr.Sum(literals))
 
 
 def _and_not_previous(
@@ -46,6 +47,7 @@ def add_objective(
     instance: Instance,
     variables: CPSATVariables,
     weights: Mapping[str, int] | None = None,
+    deadline: float | None = None,
 ) -> dict[str, cp_model.IntVar]:
     """Ajoute la scalarisation pondérée des cinq métriques du projet.
 
@@ -76,17 +78,17 @@ def add_objective(
     idle_terms: list[cp_model.IntVar] = []
     load_counts: list[cp_model.IntVar] = []
     for teacher in instance.teachers:
+        check_deadline(deadline)
         total_count = model.NewIntVar(0, instance.num_required_sessions, f"load_{teacher.id}")
-        all_teacher_vars = [v for (tid, _day), values in teacher_day.items()
-                            if tid == teacher.id for v in values]
-        model.Add(total_count == sum(all_teacher_vars))
+        all_teacher_vars = [v for day in instance.all_days for v in teacher_day[(teacher.id, day)]]
+        model.Add(total_count == cp_model.LinearExpr.Sum(all_teacher_vars))
         load_counts.append(total_count)
         for day in instance.all_days:
             occupied: list[cp_model.IntVar] = []
             for slot in instance.all_slots:
                 occ = model.NewBoolVar(f"teacher_{teacher.id}_{day}_{slot}_present")
                 values = teacher_slot[(teacher.id, day, slot)]
-                model.Add(sum(values) == occ)
+                model.Add(cp_model.LinearExpr.Sum(values) == occ)
                 occupied.append(occ)
             active = model.NewBoolVar(f"teacher_{teacher.id}_{day}_active")
             model.Add(sum(occupied) >= active)
@@ -136,6 +138,7 @@ def add_objective(
     online_break_terms: list[cp_model.IntVar] = []
     supervisors = tuple(dict.fromkeys(s.supervisor_id for s in instance.students))
     for supervisor_id in supervisors:
+        check_deadline(deadline)
         group_starts: list[cp_model.IntVar] = []
         for day in instance.days_for_phase(Phase.PREDEFENCE):
             occupied: list[cp_model.IntVar] = []
@@ -162,6 +165,7 @@ def add_objective(
                                                assignments[candidate.key])
     final_break_terms: list[cp_model.IntVar] = []
     for supervisor_id in supervisors:
+        check_deadline(deadline)
         group_starts = []
         for day in instance.days_for_phase(Phase.FINAL):
             for room in instance.rooms:
@@ -192,15 +196,15 @@ def add_objective(
     model.Add(f4 == sum(online_break_terms) + sum(final_break_terms))
 
     # f5 : nombre de couples ordonnés distincts employés en pré-soutenance.
-    pairs = tuple(sorted({(c.president_id, c.examiner_id) for c in candidates
-                          if c.phase is Phase.PREDEFENCE}))
+    vars_by_pair: DefaultDict[tuple[str, str], list[cp_model.IntVar]] = defaultdict(list)
+    for c in candidates:
+        if c.phase is Phase.PREDEFENCE:
+            vars_by_pair[(c.president_id, c.examiner_id)].append(assignments[c.key])
+    pairs = tuple(sorted(vars_by_pair))
     pair_used: list[cp_model.IntVar] = []
     for index, pair in enumerate(pairs):
-        pair_vars = [assignments[c.key] for c in candidates
-                     if c.phase is Phase.PREDEFENCE
-                     and (c.president_id, c.examiner_id) == pair]
         used = model.NewBoolVar(f"jury_pair_used_{index}")
-        _or_equivalence(model, used, pair_vars)
+        _or_equivalence(model, used, vars_by_pair[pair])
         pair_used.append(used)
     f5 = model.NewIntVar(0, max(1, len(pairs)), "metric_distinct_jury_pairs")
     model.Add(f5 == sum(pair_used))

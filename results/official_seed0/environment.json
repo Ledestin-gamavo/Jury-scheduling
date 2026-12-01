@@ -1,0 +1,33 @@
+{
+  "processor": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+  "logical_cpus": 12,
+  "memory_gb": 15.81,
+  "system": "Windows-11-10.0.26200-SP0",
+  "python": "3.13.14",
+  "dependencies": {
+    "ortools": "9.15.6755",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "threads": 1,
+  "git_commit": "c166e61ea650fd1f73e89ed38ac8ac7cff3a2ff8",
+  "git_dirty": true,
+  "command": "scripts/run_benchmarks.py --manifest data/processed/instances_v4/manifest.json --methods greedy local_search cpsat hybrid --seeds 0 --budget 60 --threads 1 --output results/official_seed0",
+  "config": {
+    "methods": [
+      "greedy",
+      "local_search",
+      "cpsat",
+      "hybrid"
+    ],
+    "seeds": [
+      0
+    ],
+    "budget_seconds": 60.0,
+    "threads": 1,
+    "output_dir": "results/official_seed0",
+    "local_search_iterations": 500
+  }
+}

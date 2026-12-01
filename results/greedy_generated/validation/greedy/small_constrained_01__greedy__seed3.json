@@ -1,0 +1,8 @@
+{
+ "valid": false,
+ "errors": [
+  "student student_010: expected 1 predefence session(s), got 0",
+  "student student_010: expected 1 final session(s), got 0"
+ ],
+ "metrics": null
+}

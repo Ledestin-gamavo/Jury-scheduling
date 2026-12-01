@@ -23,3 +23,29 @@ def test_session_outside_phase_period_is_invalid(demo_instance, demo_solution):
     changed.sessions[0] = session.moved_to(day=demo_instance.days - 1, slot=session.slot)
     result = SolutionValidator().validate(demo_instance, changed)
     assert not result.valid
+
+
+
+def test_teacher_overlap_is_rejected(demo_instance, demo_solution):
+    changed = demo_solution.copy()
+    first = changed.sessions[0]
+    second_index = next(
+        index for index, item in enumerate(changed.sessions)
+        if item.student_id != first.student_id and item.phase is first.phase
+    )
+    second = changed.sessions[second_index]
+    changed.sessions[second_index] = second.moved_to(first.day, first.slot)
+    result = SolutionValidator().validate(demo_instance, changed)
+    assert not result.valid
+    assert any("OVERLAP" in error for error in result.errors)
+
+
+def test_jury_continuity_is_rejected(demo_instance, demo_solution):
+    changed = demo_solution.copy()
+    final_index = next(index for index, item in enumerate(changed.sessions)
+                       if item.phase is Phase.FINAL)
+    final = changed.sessions[final_index]
+    changed.sessions[final_index] = final.with_jury("ENS-D", final.examiner_id)
+    result = SolutionValidator().validate(demo_instance, changed)
+    assert not result.valid
+    assert any("CONTINUITY" in error for error in result.errors)

@@ -16,6 +16,7 @@ from ortools.sat.python import cp_model
 from validation.solution_validator import SolutionValidator, ValidationResult
 
 from .cpsat_config import CPSATConfig
+from .budget import ModelBuildTimeout
 from .model import CPSATModel, build_model
 from .warm_start import WarmStartResult, add_warm_start
 
@@ -130,7 +131,19 @@ class CPSATSolver:
                 self._config, WarmStartResult(False), tuple(structural_errors),
             )
 
-        built = build_model(instance, self._config)
+        deadline = (
+            None
+            if self._config.time_limit_seconds is None
+            else started + self._config.time_limit_seconds
+        )
+        try:
+            built = build_model(instance, self._config, deadline)
+        except ModelBuildTimeout as exc:
+            return CPSATReport(
+                empty_solution, CPSATStatus.UNKNOWN, False, None, None,
+                None, None, None, time.perf_counter() - started, None,
+                self._config, WarmStartResult(False), (str(exc),),
+            )
         warm_start = (
             add_warm_start(built.model, instance, built.variables, initial_solution)
             if self._config.use_warm_start else WarmStartResult(False, ("Warm start désactivé.",))
@@ -141,7 +154,16 @@ class CPSATSolver:
         parameters.num_search_workers = self._config.num_search_workers
         parameters.log_search_progress = self._config.log_search_progress
         if self._config.time_limit_seconds is not None:
-            parameters.max_time_in_seconds = self._config.time_limit_seconds
+            # Le budget couvre la construction du modèle : seul le reste va à la recherche.
+            remaining = self._config.time_limit_seconds - (time.perf_counter() - started)
+            if remaining <= 0:
+                return CPSATReport(
+                    empty_solution, CPSATStatus.UNKNOWN, False, None, None,
+                    None, None, None, time.perf_counter() - started, None,
+                    self._config, warm_start,
+                    ("Budget épuisé pendant la construction du modèle.",),
+                )
+            parameters.max_time_in_seconds = remaining
         if self._config.relative_gap_limit is not None:
             parameters.relative_gap_limit = self._config.relative_gap_limit
         if self._config.max_memory_mb is not None:

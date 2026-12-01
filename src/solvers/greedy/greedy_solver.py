@@ -219,7 +219,9 @@ class GreedySolver:
         # Étape 4 : réparation.
         iterations = 0
         if self._config.use_repair and (pending or not validation.valid):
-            repaired = self._repair.repair(instance, solution, context=context)
+            limit = self._config.time_limit_seconds
+            deadline = None if limit is None else started + limit
+            repaired = self._repair.repair(instance, solution, context=context, deadline=deadline)
             solution = repaired.solution
             pending = list(repaired.unplaced_students)
             iterations = repaired.iterations

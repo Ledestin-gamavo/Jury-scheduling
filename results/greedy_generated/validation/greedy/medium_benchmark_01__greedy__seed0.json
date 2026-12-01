@@ -1,0 +1,38 @@
+{
+ "valid": true,
+ "errors": [],
+ "metrics": {
+  "teacher_presence_days": 120,
+  "teacher_idle_slots": 43,
+  "teacher_load_range": 13,
+  "supervisor_group_breaks": 41,
+  "distinct_jury_pairs": 14,
+  "teacher_session_counts": {
+   "teacher_001": 7,
+   "teacher_002": 6,
+   "teacher_003": 10,
+   "teacher_004": 13,
+   "teacher_005": 9,
+   "teacher_006": 10,
+   "teacher_007": 1,
+   "teacher_008": 11,
+   "teacher_009": 10,
+   "teacher_010": 9,
+   "teacher_011": 2,
+   "teacher_012": 12,
+   "teacher_013": 11,
+   "teacher_014": 13,
+   "teacher_015": 8,
+   "teacher_016": 12,
+   "teacher_017": 8,
+   "teacher_018": 7,
+   "teacher_019": 14,
+   "teacher_020": 9,
+   "teacher_021": 14,
+   "teacher_022": 7,
+   "teacher_023": 12,
+   "teacher_024": 13,
+   "teacher_025": 10
+  }
+ }
+}

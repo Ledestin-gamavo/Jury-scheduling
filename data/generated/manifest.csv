@@ -1,0 +1,21 @@
+instance_id,file,size,variant,seed,students,eligible_final,sessions,teachers,presidents,examiners,rooms,domains,days,slots_per_day,teacher_availability_density,student_availability_density,room_availability_density,teacher_load_ratio,room_load_ratio,difficulty_score,estimated_difficulty
+demo_easy_01,data/generated/instances/demo_easy_01.json,demo,easy,20261202,5,4,9,6,3,4,3,2,5,6,0.9,0.8867,0.7111,0.2,0.1905,0.3,facile
+small_easy_01,data/generated/instances/small_easy_01.json,small,easy,20262202,16,10,26,11,10,9,3,3,6,8,0.8447,0.8958,0.6736,0.2925,0.4167,0.572,facile
+small_balanced_01,data/generated/instances/small_balanced_01.json,small,balanced,20262302,10,6,16,8,7,7,2,3,5,8,0.6062,0.74,0.525,0.3304,0.4286,0.8224,facile
+small_constrained_01,data/generated/instances/small_constrained_01.json,small,constrained,20262402,16,10,26,9,5,7,2,3,6,8,0.4005,0.4701,0.7083,0.6327,0.5556,1.2322,difficile
+small_tight_01,data/generated/instances/small_tight_01.json,small,tight,20262502,15,14,29,8,6,5,1,3,7,8,0.1853,0.2321,0.9643,0.9351,0.7778,1.7498,très difficile
+medium_balanced_01,data/generated/instances/medium_balanced_01.json,medium,balanced,20263302,54,46,100,26,18,18,3,4,9,8,0.6576,0.7356,0.7083,0.3293,0.7077,1.0501,moyenne
+medium_constrained_01,data/generated/instances/medium_constrained_01.json,medium,constrained,20263402,75,59,134,29,25,19,2,4,12,8,0.4314,0.4772,0.724,0.4258,0.686,1.2546,difficile
+medium_tight_01,data/generated/instances/medium_tight_01.json,medium,tight,20263502,62,56,118,23,19,17,2,4,9,8,0.2657,0.224,0.7153,0.8044,0.7671,1.5387,très difficile
+large_balanced_01,data/generated/instances/large_balanced_01.json,large,balanced,20264302,112,91,203,49,33,35,5,5,9,10,0.58,0.7218,0.7356,0.3636,0.7398,1.1598,moyenne
+large_constrained_01,data/generated/instances/large_constrained_01.json,large,constrained,20264402,239,194,433,83,62,55,4,5,15,10,0.3686,0.469,0.6617,0.385,0.8398,1.4712,difficile
+stress_balanced_01,data/generated/instances/stress_balanced_01.json,stress,balanced,20265302,328,261,589,135,102,97,8,6,10,10,0.6256,0.736,0.7588,0.2833,0.721,1.0954,moyenne
+small_benchmark_01,data/generated/instances/small_benchmark_01.json,small,benchmark,20262602,16,15,31,10,9,7,2,3,6,8,0.5896,0.6667,0.5938,0.4611,0.625,1.0354,moyenne
+small_benchmark_02,data/generated/instances/small_benchmark_02.json,small,benchmark,20262603,20,15,35,12,7,7,2,3,6,8,0.6337,0.6677,0.7083,0.4942,0.7143,1.0806,moyenne
+small_benchmark_03,data/generated/instances/small_benchmark_03.json,small,benchmark,20262604,20,17,37,12,9,10,2,3,6,8,0.6267,0.6885,0.5,0.4815,0.68,1.0533,moyenne
+medium_benchmark_01,data/generated/instances/medium_benchmark_01.json,medium,benchmark,20263602,53,44,97,25,18,19,3,4,9,8,0.6272,0.6837,0.6944,0.4103,0.6875,1.0603,moyenne
+medium_benchmark_02,data/generated/instances/medium_benchmark_02.json,medium,benchmark,20263603,48,34,82,23,17,18,3,4,7,8,0.597,0.6778,0.5714,0.4531,0.7907,1.1937,moyenne
+medium_benchmark_03,data/generated/instances/medium_benchmark_03.json,medium,benchmark,20263604,66,53,119,30,24,21,3,4,7,8,0.6101,0.691,0.619,0.4292,0.8413,1.2312,difficile
+large_benchmark_01,data/generated/instances/large_benchmark_01.json,large,benchmark,20264602,202,165,367,85,62,60,5,5,11,10,0.5845,0.6644,0.6564,0.3577,0.7895,1.205,difficile
+large_benchmark_02,data/generated/instances/large_benchmark_02.json,large,benchmark,20264603,182,156,338,77,50,58,5,5,9,10,0.5494,0.678,0.7178,0.3859,0.7839,1.2345,difficile
+large_benchmark_03,data/generated/instances/large_benchmark_03.json,large,benchmark,20264604,161,136,297,68,52,50,5,5,10,10,0.5885,0.6871,0.74,0.3889,0.8095,1.221,difficile

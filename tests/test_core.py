@@ -28,3 +28,15 @@ def test_solution_copy_does_not_share_session_list():
     duplicate.add(Session("student", Phase.PREDEFENCE, 0, 0, None, "p", "e"))
     assert len(original) == 0
     assert len(duplicate) == 1
+
+
+
+def test_session_phase_room_consistency():
+    from core.enums import Phase
+    from core.session import Session
+
+    online = Session("S1", Phase.PREDEFENCE, 0, 0, None, "T1", "T2")
+    final = Session("S1", Phase.FINAL, 1, 0, "R1", "T1", "T2")
+    assert online.has_consistent_room
+    assert final.has_consistent_room
+    assert not online.with_room("R1").has_consistent_room

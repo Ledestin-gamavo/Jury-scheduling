@@ -22,10 +22,16 @@ class CPSATModel:
     metrics: dict[str, cp_model.IntVar]
 
 
-def build_model(instance: Instance, config: CPSATConfig) -> CPSATModel:
-    """Construit variables, contraintes dures et objectif pondéré."""
+def build_model(
+    instance: Instance, config: CPSATConfig, deadline: float | None = None
+) -> CPSATModel:
+    """Construit variables, contraintes dures et objectif pondéré.
+
+    Raises:
+        ModelBuildTimeout: ``deadline`` (``time.perf_counter``) atteinte en cours de construction.
+    """
     model = cp_model.CpModel()
-    variables = create_variables(model, instance)
-    add_hard_constraints(model, instance, variables)
-    metrics = add_objective(model, instance, variables, config.objective_weights)
+    variables = create_variables(model, instance, deadline)
+    add_hard_constraints(model, instance, variables, deadline)
+    metrics = add_objective(model, instance, variables, config.objective_weights, deadline)
     return CPSATModel(model=model, variables=variables, metrics=metrics)

@@ -9,6 +9,8 @@ from core.enums import Phase, Role
 from core.instance import Instance
 from ortools.sat.python import cp_model
 
+from .budget import check_deadline
+
 if TYPE_CHECKING:
     from collections.abc import Iterable
 
@@ -49,7 +51,9 @@ class CPSATVariables:
     by_student_phase: dict[tuple[str, Phase], list[cp_model.IntVar]]
 
 
-def generate_candidates(instance: Instance) -> tuple[AssignmentCandidate, ...]:
+def generate_candidates(
+    instance: Instance, deadline: float | None = None
+) -> tuple[AssignmentCandidate, ...]:
     """Énumère uniquement les affectations compatibles avec les données statiques.
 
     Les conflits entre séances et les capacités globales restent des contraintes
@@ -60,6 +64,7 @@ def generate_candidates(instance: Instance) -> tuple[AssignmentCandidate, ...]:
     presidents = tuple(t for t in instance.teachers if t.can_serve_as(Role.PRESIDENT))
     examiners = tuple(t for t in instance.teachers if t.can_serve_as(Role.EXAMINER))
     for student in instance.students:
+        check_deadline(deadline)
         supervisor = instance.teacher(student.supervisor_id)
         for phase in student.required_phases():
             days = instance.days_for_phase(phase)
@@ -97,22 +102,26 @@ def generate_candidates(instance: Instance) -> tuple[AssignmentCandidate, ...]:
 def create_variables(
     model: cp_model.CpModel,
     instance: Instance,
+    deadline: float | None = None,
 ) -> CPSATVariables:
     """Crée une variable booléenne par affectation admissible.
 
     Args:
         model: Modèle CP-SAT à enrichir.
         instance: Instance métier immuable.
+        deadline: Échéance ``time.perf_counter`` (``ModelBuildTimeout`` au-delà).
 
     Returns:
         Registre des candidats, variables et index par étudiant/phase.
     """
-    candidates = generate_candidates(instance)
+    candidates = generate_candidates(instance, deadline)
     assignments: dict[tuple[str, Phase, str, str, str | None, int, int], cp_model.IntVar] = {}
     by_student_phase: dict[tuple[str, Phase], list[cp_model.IntVar]] = {
         key: [] for key in instance.required_sessions()
     }
     for index, candidate in enumerate(candidates):
+        if index % 20000 == 0:
+            check_deadline(deadline)
         variable = model.NewBoolVar(f"assign_{index}")
         assignments[candidate.key] = variable
         by_student_phase[(candidate.student_id, candidate.phase)].append(variable)

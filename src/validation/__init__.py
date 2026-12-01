@@ -81,6 +81,11 @@ from .role_constraints import (
     check_roles,
     check_teacher_references,
 )
+from .official import (
+    official_validate,
+    official_validate_files,
+    official_validate_instance,
+)
 from .room_constraints import check_room_exists, check_room_presence, check_rooms
 from .solution_validator import (
     CONSTRAINT_CHECKS,
@@ -98,6 +103,10 @@ __all__ = [
     "SolutionValidator",
     "ValidationResult",
     "validate_solution",
+    # Validateur officiel (references/validator.py)
+    "official_validate",
+    "official_validate_files",
+    "official_validate_instance",
     "CONSTRAINT_CHECKS",
     "ConstraintCheck",
     # Contrôles structurels

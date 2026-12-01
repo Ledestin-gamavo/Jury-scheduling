@@ -1,0 +1,28 @@
+{
+ "valid": false,
+ "errors": [
+  "student student_012: expected 1 predefence session(s), got 0",
+  "student student_012: expected 1 final session(s), got 0",
+  "student student_017: expected 1 predefence session(s), got 0",
+  "student student_017: expected 1 final session(s), got 0",
+  "student student_025: expected 1 predefence session(s), got 0",
+  "student student_025: expected 1 final session(s), got 0",
+  "student student_028: expected 1 predefence session(s), got 0",
+  "student student_028: expected 1 final session(s), got 0",
+  "student student_035: expected 1 predefence session(s), got 0",
+  "student student_035: expected 1 final session(s), got 0",
+  "student student_043: expected 1 predefence session(s), got 0",
+  "student student_043: expected 1 final session(s), got 0",
+  "student student_047: expected 1 predefence session(s), got 0",
+  "student student_047: expected 1 final session(s), got 0",
+  "student student_056: expected 1 predefence session(s), got 0",
+  "student student_056: expected 1 final session(s), got 0",
+  "student student_057: expected 1 predefence session(s), got 0",
+  "student student_057: expected 1 final session(s), got 0",
+  "student student_058: expected 1 predefence session(s), got 0",
+  "student student_058: expected 1 final session(s), got 0",
+  "student student_061: expected 1 predefence session(s), got 0",
+  "student student_061: expected 1 final session(s), got 0"
+ ],
+ "metrics": null
+}

@@ -1,661 +1,96 @@
-# Solveur Glouton (Greedy Solver)
+# Méthode de référence : Greedy
 
-## Objectif
+Construction gloutonne simple et explicable, avec une réparation bornée.
+C'est la **référence** à laquelle les méthodes d'optimisation sont comparées.
+Code : [src/solvers/greedy/](../src/solvers/greedy/).
 
-Le solveur glouton constitue la première méthode de résolution du projet.
+## Algorithme
 
-Son rôle est de construire rapidement une solution valide respectant l'ensemble des contraintes du problème.
-
-Il fournit :
-
-- une première solution exploitable ;
-- un point de départ pour la recherche locale ;
-- un point de départ pour le solveur CP-SAT.
-
----
-
-# Position dans l'Architecture
-
-Le Greedy Solver intervient après les phases :
-
-```text
-Core
-    ↓
-Preprocessing
-    ↓
-Validation
+```
+contexte ← pré-traitement (disponibilités, binômes admissibles J(s))      [preprocessing]
+1. Pré-soutenances, étudiants triés par MRV
+     pour chaque binôme (p, e) de J(s), classé par coût estimé :
+         si s est admissible et qu'aucune finale n'est possible avec (p, e) : binôme suivant
+         placer la pré-soutenance au meilleur créneau faisable ; arrêt au premier succès
+     sinon : s en attente
+2. Finales, admissibles triés par MRV, avec le binôme de la pré-soutenance (H21)
+     meilleur (jour, créneau, salle) faisable ; sinon s est retiré et mis en attente
+3. Validation complète (SolutionValidator)
+4. Réparation si des étudiants sont en attente (au plus max_repair_iterations tours,
+   et jamais au-delà de l'échéance time_limit_seconds) :
+     évincer jusqu'à repair_eviction_size étudiants liés (même encadrant,
+     puis enseignants partagés), réinsérer attente + évincés par MRV ;
+     garder l'état si le nombre d'étudiants en attente n'augmente pas, sinon revenir en arrière
+5. Statut : valid | incomplete | invalid | invalid_instance
 ```
 
-et avant :
-
-```text
-Local Search
-    ↓
-CP-SAT
-```
-
-Pipeline :
-
-```text
-Instance
-    ↓
-Preprocessing
-    ↓
-Greedy Solver
-    ↓
-Solution Valide
-```
-
----
-
-# Philosophie
-
-La stratégie gloutonne consiste à construire progressivement le planning.
-
-À chaque étape :
-
-```text
-Choisir le meilleur candidat localement
-```
-
-sans explorer exhaustivement toutes les possibilités futures.
-
-Cette approche privilégie :
-
-- la rapidité ;
-- la simplicité ;
-- la robustesse.
-
----
-
-# Structure du Module
-
-Répertoire :
-
-```text
-src/solvers/greedy/
-```
-
-Contenu :
-
-```text
-__init__.py
-
-greedy_config.py
-
-candidate_ranking.py
-
-session_builder.py
-
-repair.py
-
-greedy_solver.py
-```
-
----
-
-# Vue Générale de l'Algorithme
-
-Le solveur exécute cinq étapes principales.
-
-```text
-1. Construction des pré-soutenances
-
-2. Construction des finales
-
-3. Validation
-
-4. Réparation locale
-
-5. Évaluation
-```
-
----
-
-# Étape 1 : Construction des Pré-soutenances
-
-Les étudiants sont traités dans un ordre intelligent.
-
-Méthode utilisée :
-
-```text
-MRV
-(Minimum Remaining Values)
-```
-
-Le principe consiste à traiter en priorité :
-
-```text
-les étudiants les plus difficiles à placer
-```
-
-afin de réduire le risque d'échec ultérieur.
-
----
-
-# Heuristique MRV
-
-Chaque étudiant reçoit un niveau de difficulté.
-
-Cette difficulté dépend notamment :
-
-```text
-nombre de créneaux possibles
-
-nombre de jurys possibles
-```
-
-Les étudiants les plus contraints sont traités en premier.
-
----
-
-# Sélection du Jury
-
-Pour chaque étudiant :
-
-```text
-plusieurs binômes
-(président, examinateur)
-```
-
-peuvent être admissibles.
-
-Le module :
-
-```text
-candidate_ranking.py
-```
-
-classe ces binômes.
-
----
-
-## Critères Utilisés
-
-### Réutilisation des Jurys
-
-Un jury déjà utilisé est favorisé.
-
-Objectif :
-
-```text
-réduire distinct_jury_pairs
-```
-
----
-
-### Charge Enseignant
-
-Les enseignants peu sollicités sont favorisés.
-
-Objectif :
-
-```text
-améliorer teacher_load_range
-```
-
----
-
-# Sélection du Créneau
-
-Après sélection du jury :
-
-```text
-créneau candidat
-```
-
-↓
-
-```text
-classement
-```
-
-↓
-
-```text
-meilleur créneau
-```
-
----
-
-## Critères Utilisés
-
-### Jours de Présence
-
-Favoriser les jours déjà occupés.
-
-Objectif :
-
-```text
-teacher_presence_days
-```
-
----
-
-### Temps Morts
-
-Favoriser les créneaux qui réduisent les trous.
-
-Objectif :
-
-```text
-teacher_idle_slots
-```
-
----
-
-### Regroupement Encadrant
-
-Favoriser les créneaux proches d'autres étudiants du même encadrant.
-
-Objectif :
-
-```text
-supervisor_group_breaks
-```
-
----
-
-# Étape 2 : Construction des Finales
-
-Les finales sont construites après les pré-soutenances.
-
-Le principe fondamental est :
-
-```text
-continuité du jury
-```
-
-Le jury utilisé en finale doit être identique à celui utilisé en pré-soutenance.
-
----
-
-# Sélection de la Salle
-
-Les salles admissibles sont classées.
-
-Critère principal :
-
-```text
-regroupement de l'encadrant
-```
-
-Le solveur cherche à maintenir autant que possible les étudiants d'un même encadrant dans des blocs cohérents.
-
----
-
-# SessionBuilder
-
-Classe centrale :
-
-```python
-SessionBuilder
-```
-
-Responsabilités :
-
-- vérifier les contraintes dures ;
-- trouver les créneaux admissibles ;
-- construire les séances ;
-- assurer la continuité du jury.
-
----
-
-# ScheduleState
-
-Classe :
-
-```python
-ScheduleState
-```
-
-Responsable de l'état courant du planning.
-
-Elle maintient :
-
-```text
-occupations enseignants
-
-occupations étudiants
-
-occupations salles
-
-charges
-
-utilisation des jurys
-
-groupes encadrants
-```
-
----
-
-# Contraintes Vérifiées
-
-Le solveur respecte notamment :
-
-```text
-Disponibilités
-
-Conflits enseignants
-
-Conflits étudiants
-
-Conflits salles
-
-Capacités journalières
-
-Compatibilité domaine
-
-Rôles académiques
-
-Continuité du jury
-```
-
----
-
-# Étape 3 : Validation
-
-Une fois la construction terminée :
-
-```python
-SolutionValidator
-```
-
-est exécuté.
-
-Il constitue la validation officielle.
-
-Aucune solution n'est considérée valide sans cette étape.
-
----
-
-# Étape 4 : Réparation Locale
-
-Lorsque certains étudiants restent non placés :
-
-```text
-RepairOperator
-```
-
-est utilisé.
-
----
-
-## Principe
-
-### Conservation
-
-Les étudiants déjà cohérents sont conservés.
-
----
-
-### Réinsertion
-
-Les étudiants non planifiés sont replanifiés.
-
----
-
-### Éviction Contrôlée
-
-Si nécessaire :
-
-```text
-quelques étudiants sont retirés
-```
-
-pour libérer des ressources.
-
-Ils sont ensuite réinsérés.
-
----
-
-# Réparation par Éviction
-
-Le solveur privilégie l'éviction :
-
-```text
-des étudiants partageant
-le même encadrant
-```
-
-ou
-
-```text
-des étudiants partageant
-un enseignant commun
-```
-
-car ils sont les plus susceptibles de provoquer le conflit.
-
----
-
-# Reproductibilité
-
-Tous les choix aléatoires utilisent :
-
-```python
-random_seed
-```
-
-Ainsi :
-
-```text
-même instance
-
-même configuration
-
-même graine
-```
-
-↓
-
-```text
-même résultat
-```
-
----
-
-# Configuration
-
-La configuration est centralisée dans :
-
-```python
-GreedyConfig
-```
-
----
-
-# Paramètres Principaux
-
-```text
-random_seed
-
-use_candidate_ordering
-
-use_repair
-
-max_repair_iterations
-
-use_mrv_ordering
-```
-
----
-
-# Paramètres Avancés
-
-Poids heuristiques :
-
-```text
-weight_new_jury_pair
-
-weight_teacher_load
-
-weight_presence_days
-
-weight_idle_slots
-
-weight_group_breaks
-```
-
-Ces poids influencent le comportement du classement glouton.
-
----
-
-# Évaluation
-
-Une fois validée :
-
-```python
-SolutionEvaluator
-```
-
-calcule :
-
-```text
-teacher_presence_days
-
-teacher_idle_slots
-
-teacher_load_range
-
-supervisor_group_breaks
-
-distinct_jury_pairs
-```
-
----
-
-# Avantages
-
-Le Greedy Solver présente plusieurs avantages.
-
-### Rapidité
-
-Construction très rapide d'une solution.
-
----
-
-### Simplicité
-
-Architecture claire et maintenable.
-
----
-
-### Robustesse
-
-Respect systématique des contraintes.
-
----
-
-### Point de Départ
-
-Fournit une excellente solution initiale pour :
-
-```text
-Local Search
-
-CP-SAT
-
-Hybrid Solver
-```
-
----
-
-# Limites
-
-Le solveur reste une heuristique.
-
-Il ne garantit pas :
-
-```text
-l'optimalité
-```
-
-ni même :
-
-```text
-une planification complète
-```
-
-sur certaines instances très contraintes.
-
----
-
-# Statuts Possibles
-
-Le solveur peut retourner les statuts :
-
----
-
-## VALID
-
-```text
-Planning complet et valide
-```
-
----
-
-## INCOMPLETE
-
-```text
-Certains étudiants
-n'ont pas pu être placés
-```
-
----
-
-## INVALID
-
-```text
-Planning rejeté
-par la validation
-```
-
----
-
-## INVALID_INSTANCE
-
-```text
-Instance incohérente
-avant même la résolution
-```
-
----
-
-# Intégration avec le Pipeline Global
-
-Le Greedy Solver constitue la première étape de résolution complète.
-
-Architecture cible :
-
-```text
-Greedy Solver
-        ↓
-Local Search Solver
-        ↓
-CP-SAT Solver
-        ↓
-Solution Finale
-```
-
-Cette approche permet de combiner :
-
-- rapidité de construction ;
-- amélioration progressive ;
-- optimisation avancée.
-
----
-
-# Conclusion
-
-Le Greedy Solver constitue la pierre angulaire du système de résolution.
-
-Son rôle est de produire rapidement une solution valide en exploitant plusieurs heuristiques de construction :
-
-- MRV ;
-- classement des jurys ;
-- classement des créneaux ;
-- classement des salles ;
-- réparation locale.
-
-Même s'il ne garantit pas l'optimalité, il fournit une base solide pour toutes les étapes d'optimisation ultérieures du projet.
+- **MRV** (*Minimum Remaining Values*) : on traite d'abord l'étudiant qui a le
+  moins de créneaux candidats, puis le moins de binômes. Les égalités restantes
+  sont départagées par l'identifiant, ce qui sert seulement à rendre l'ordre
+  déterministe.
+- **Faisabilité** : un placement n'est proposé que s'il respecte toutes les
+  contraintes H1–H21 dans l'état courant (`ScheduleState`), qui suit
+  occupations, plafonds et charges de façon incrémentale.
+- **Anticipation** : un binôme n'est retenu en pré-soutenance que si une
+  finale reste possible avec lui. Sans cela, la continuité H21 ferait souvent
+  échouer l'étape 2.
+
+## Coût estimé (classement des candidats)
+
+Pour ordonner binômes, créneaux et salles, Greedy utilise un coût local qui
+reprend les objectifs O1–O5 de façon incrémentale :
+
+| Paramètre | Défaut | Terme |
+|---|---|---|
+| `weight_new_jury_pair` | 3.0 | binôme jamais utilisé (O5) |
+| `weight_teacher_load` | 0.5 | charge cumulée du binôme (O3) |
+| `weight_presence_days` | 1.0 | nouveau jour de présence (O1) |
+| `weight_idle_slots` | 1.0 | créneau d'attente ajouté (O2) |
+| `weight_group_breaks` | 2.0 | rupture de groupe d'encadrant ajoutée (O4) |
+
+Avec `use_candidate_ordering=False`, Greedy devient un *first-fit* pur :
+premier candidat faisable dans l'ordre de l'instance.
+
+## Aléa et reproductibilité
+
+L'aléa vient de deux sources : le départage des candidats de coût égal et le
+tirage des étudiants évincés. Les deux sont pilotés par `random_seed`. La
+méthode est donc **stochastique** et elle est exécutée avec les graines 0 à 4.
+À graine et instance identiques, le résultat est identique (testé).
+
+## Paramètres (`GreedyConfig`)
+
+| Paramètre | Défaut | Rôle |
+|---|---|---|
+| `random_seed` | 0 | graine |
+| `time_limit_seconds` | 60.0 | budget mural (la réparation s'arrête à l'échéance) |
+| `use_mrv_ordering` | True | ordre MRV |
+| `use_candidate_ordering` | True | classement par coût (sinon first-fit) |
+| `use_repair` | True | réparation par éviction |
+| `max_repair_iterations` | 50 | tours de réparation |
+| `repair_eviction_size` | 3 | évincés par étudiant en attente et par tour |
+
+Ces valeurs ont été fixées **avant** la campagne et ne sont pas réglées
+instance par instance.
+
+## Résultats observés (instances générées, campagne `results/greedy_generated/`)
+
+- **92 exécutions valides sur 100** (20 instances × 5 graines), toutes en moins
+  de 1,1 s, y compris l'instance *stress* de 328 étudiants.
+- Échecs sur deux instances **solvables** (le témoin le prouve) :
+  `small_constrained_01` (3 graines sur 5) et `medium_tight_01` (5 sur 5).
+  Greedy y termine avec un planning incomplet bien avant le budget : la
+  réparation s'arrête au bout de 50 tours, pas à cause du temps. Ces cas
+  montrent la limite d'une construction sans retour arrière global.
+- Les séances placées respectent toujours toutes les contraintes : en cas
+  d'échec, seules des séances manquent (`test_greedy_never_returns_a_violation_other_than_missing_sessions`).
+
+## Limites
+
+- Aucun retour arrière global : un choix de binôme précoce peut bloquer un
+  étudiant traité plus tard.
+- Le coût local ne voit pas l'effet global (par exemple l'étendue de charge O3).
+- Sur les instances très tendues, la réparation par éviction aléatoire peut
+  boucler sans progrès. On peut alors augmenter `max_repair_iterations` dans
+  la limite du budget, mais cela change la référence et doit être fait avant
+  la campagne finale.

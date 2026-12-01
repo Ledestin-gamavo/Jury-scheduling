@@ -9,6 +9,7 @@ from core.enums import Phase
 from core.instance import Instance
 from ortools.sat.python import cp_model
 
+from .budget import check_deadline
 from .variables import CPSATVariables
 
 
@@ -16,6 +17,7 @@ def add_hard_constraints(
     model: cp_model.CpModel,
     instance: Instance,
     variables: CPSATVariables,
+    deadline: float | None = None,
 ) -> None:
     """Ajoute les contraintes d'affectation, de ressources et de continuité.
 
@@ -25,28 +27,29 @@ def add_hard_constraints(
     candidates = variables.candidates
     assignments = variables.assignments
 
-    # C2-C4 : exactement une affectation pour chaque phase requise.
+    # H1-H2 : exactement une affectation pour chaque phase requise.
     for key in instance.required_sessions():
-        model.Add(sum(variables.by_student_phase[key]) == 1)
+        model.Add(cp_model.LinearExpr.Sum(variables.by_student_phase[key]) == 1)
 
-    # C17 : le binôme président/examinateur est identique entre les phases.
-    for student in instance.students:
-        if not student.eligible_final:
-            continue
-        pairs = {
-            (c.president_id, c.examiner_id)
-            for c in candidates if c.student_id == student.id
-        }
-        for president_id, examiner_id in pairs:
-            pre = [assignments[c.key] for c in candidates
-                   if c.student_id == student.id and c.phase is Phase.PREDEFENCE
-                   and c.president_id == president_id and c.examiner_id == examiner_id]
-            final = [assignments[c.key] for c in candidates
-                     if c.student_id == student.id and c.phase is Phase.FINAL
-                     and c.president_id == president_id and c.examiner_id == examiner_id]
-            model.Add(sum(pre) == sum(final))
+    # H21 : le binôme président/examinateur est identique entre les phases.
+    # Index en une passe (student, président, examinateur) -> variables par phase.
+    eligible = {s.id for s in instance.students if s.eligible_final}
+    by_pair: DefaultDict[tuple[str, str, str], dict[Phase, list[cp_model.IntVar]]] = defaultdict(
+        lambda: {Phase.PREDEFENCE: [], Phase.FINAL: []}
+    )
+    for c in candidates:
+        if c.student_id in eligible:
+            by_pair[(c.student_id, c.president_id, c.examiner_id)][c.phase].append(
+                assignments[c.key]
+            )
+    for phases in by_pair.values():
+        model.Add(
+            cp_model.LinearExpr.Sum(phases[Phase.PREDEFENCE])
+            == cp_model.LinearExpr.Sum(phases[Phase.FINAL])
+        )
 
-    # C10-C11 et C21 : ressources non chevauchantes.
+    check_deadline(deadline)
+    # H13-H15 : ressources non chevauchantes.
     teacher_slot: DefaultDict[tuple[str, int, int], list[cp_model.IntVar]] = defaultdict(list)
     student_slot: DefaultDict[tuple[str, int, int], list[cp_model.IntVar]] = defaultdict(list)
     room_slot: DefaultDict[tuple[str, int, int], list[cp_model.IntVar]] = defaultdict(list)
@@ -66,17 +69,18 @@ def add_hard_constraints(
             room_slot[(candidate.room_id, candidate.day, candidate.slot)].append(variable)
             room_day[(candidate.room_id, candidate.day)].append(variable)
 
+    check_deadline(deadline)
     for values in teacher_slot.values():
-        model.Add(sum(values) <= 1)
+        model.Add(cp_model.LinearExpr.Sum(values) <= 1)
     for values in student_slot.values():
-        model.Add(sum(values) <= 1)
+        model.Add(cp_model.LinearExpr.Sum(values) <= 1)
     for values in room_slot.values():
-        model.Add(sum(values) <= 1)
+        model.Add(cp_model.LinearExpr.Sum(values) <= 1)
 
-    # C22-C23 : plafonds journaliers, toutes phases pour les enseignants.
+    # H19-H20 : plafonds journaliers, toutes phases pour les enseignants.
     for teacher in instance.teachers:
         for day in instance.all_days:
-            model.Add(sum(teacher_day[(teacher.id, day)]) <= teacher.max_sessions_per_day)
+            model.Add(cp_model.LinearExpr.Sum(teacher_day[(teacher.id, day)]) <= teacher.max_sessions_per_day)
     for room in instance.rooms:
         for day in instance.all_days:
-            model.Add(sum(room_day[(room.id, day)]) <= room.max_sessions_per_day)
+            model.Add(cp_model.LinearExpr.Sum(room_day[(room.id, day)]) <= room.max_sessions_per_day)

@@ -1,0 +1,16 @@
+{
+ "valid": false,
+ "errors": [
+  "student student_001: expected 1 predefence session(s), got 0",
+  "student student_001: expected 1 final session(s), got 0",
+  "student student_002: expected 1 predefence session(s), got 0",
+  "student student_002: expected 1 final session(s), got 0",
+  "student student_035: expected 1 predefence session(s), got 0",
+  "student student_035: expected 1 final session(s), got 0",
+  "student student_051: expected 1 predefence session(s), got 0",
+  "student student_051: expected 1 final session(s), got 0",
+  "student student_059: expected 1 predefence session(s), got 0",
+  "student student_059: expected 1 final session(s), got 0"
+ ],
+ "metrics": null
+}

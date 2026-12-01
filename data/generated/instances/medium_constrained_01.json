@@ -1,0 +1,10907 @@
+{
+ "schema_version": "4.0",
+ "instance_id": "medium_constrained_01",
+ "size": "medium",
+ "seed": 20263402,
+ "days": 12,
+ "slots_per_day": 8,
+ "predefence_days": [
+  0,
+  1,
+  2
+ ],
+ "final_defence_days": [
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "domains": [
+  "IA",
+  "Reseaux",
+  "Genie_Logiciel",
+  "Securite"
+ ],
+ "teachers": [
+  {
+   "id": "teacher_001",
+   "domains": [
+    "IA"
+   ],
+   "eligible_roles": [
+    "examiner"
+   ],
+   "max_sessions_per_day": 4,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      2
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_002",
+   "domains": [
+    "IA"
+   ],
+   "eligible_roles": [
+    "president"
+   ],
+   "max_sessions_per_day": 4,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      2
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      4,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      6
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      2,
+      4,
+      5,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_003",
+   "domains": [
+    "Reseaux"
+   ],
+   "eligible_roles": [
+    "president",
+    "examiner"
+   ],
+   "max_sessions_per_day": 4,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      2
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      4,
+      6
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      1
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_004",
+   "domains": [
+    "Reseaux"
+   ],
+   "eligible_roles": [
+    "president",
+    "examiner"
+   ],
+   "max_sessions_per_day": 4,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      2,
+      5
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      5
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      1
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      2
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_005",
+   "domains": [
+    "Genie_Logiciel",
+    "Securite"
+   ],
+   "eligible_roles": [
+    "president",
+    "examiner"
+   ],
+   "max_sessions_per_day": 4,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      5,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      6
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_006",
+   "domains": [
+    "Genie_Logiciel",
+    "IA",
+    "Reseaux"
+   ],
+   "eligible_roles": [
+    "examiner"
+   ],
+   "max_sessions_per_day": 4,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      2,
+      6
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      1,
+      2,
+      3,
+      5
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_007",
+   "domains": [
+    "IA"
+   ],
+   "eligible_roles": [
+    "president",
+    "examiner"
+   ],
+   "max_sessions_per_day": 4,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      3,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      5,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      3,
+      5
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      1,
+      4,
+      6
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_008",
+   "domains": [
+    "Securite"
+   ],
+   "eligible_roles": [
+    "president",
+    "examiner"
+   ],
+   "max_sessions_per_day": 4,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      3,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      2,
+      4,
+      6
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      1
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      1,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      1
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      5
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_009",
+   "domains": [
+    "Genie_Logiciel"
+   ],
+   "eligible_roles": [],
+   "max_sessions_per_day": 2,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_010",
+   "domains": [
+    "Reseaux"
+   ],
+   "eligible_roles": [
+    "president",
+    "examiner"
+   ],
+   "max_sessions_per_day": 4,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      1,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      5,
+      6
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_011",
+   "domains": [
+    "Genie_Logiciel",
+    "IA",
+    "Securite"
+   ],
+   "eligible_roles": [
+    "president",
+    "examiner"
+   ],
+   "max_sessions_per_day": 4,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      6
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_012",
+   "domains": [
+    "Securite"
+   ],
+   "eligible_roles": [
+    "president",
+    "examiner"
+   ],
+   "max_sessions_per_day": 3,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      3,
+      6
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      3,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      1
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      1,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_013",
+   "domains": [
+    "Reseaux"
+   ],
+   "eligible_roles": [
+    "president",
+    "examiner"
+   ],
+   "max_sessions_per_day": 5,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      3,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      6
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_014",
+   "domains": [
+    "Genie_Logiciel",
+    "Reseaux",
+    "Securite"
+   ],
+   "eligible_roles": [
+    "president"
+   ],
+   "max_sessions_per_day": 3,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      3,
+      5
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      3
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      2
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_015",
+   "domains": [
+    "Genie_Logiciel"
+   ],
+   "eligible_roles": [
+    "president",
+    "examiner"
+   ],
+   "max_sessions_per_day": 3,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      4
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_016",
+   "domains": [
+    "IA"
+   ],
+   "eligible_roles": [
+    "president",
+    "examiner"
+   ],
+   "max_sessions_per_day": 4,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      5
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      4,
+      5,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_017",
+   "domains": [
+    "Genie_Logiciel"
+   ],
+   "eligible_roles": [
+    "president"
+   ],
+   "max_sessions_per_day": 4,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      1,
+      3
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      3
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_018",
+   "domains": [
+    "Securite"
+   ],
+   "eligible_roles": [
+    "examiner"
+   ],
+   "max_sessions_per_day": 3,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      5,
+      6
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      6
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_019",
+   "domains": [
+    "Securite"
+   ],
+   "eligible_roles": [
+    "president"
+   ],
+   "max_sessions_per_day": 4,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      5
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      3,
+      5
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_020",
+   "domains": [
+    "Securite"
+   ],
+   "eligible_roles": [
+    "president",
+    "examiner"
+   ],
+   "max_sessions_per_day": 4,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      3,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      1
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      2,
+      5
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_021",
+   "domains": [
+    "IA"
+   ],
+   "eligible_roles": [
+    "president"
+   ],
+   "max_sessions_per_day": 5,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      3,
+      4
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      6
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      3
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      1,
+      5
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_022",
+   "domains": [
+    "IA",
+    "Reseaux",
+    "Securite"
+   ],
+   "eligible_roles": [
+    "president"
+   ],
+   "max_sessions_per_day": 5,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_023",
+   "domains": [
+    "Genie_Logiciel",
+    "Reseaux"
+   ],
+   "eligible_roles": [
+    "president"
+   ],
+   "max_sessions_per_day": 4,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      1
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_024",
+   "domains": [
+    "Genie_Logiciel",
+    "IA"
+   ],
+   "eligible_roles": [
+    "president",
+    "examiner"
+   ],
+   "max_sessions_per_day": 4,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      2,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      2,
+      4
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      2
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      4
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_025",
+   "domains": [
+    "Genie_Logiciel"
+   ],
+   "eligible_roles": [
+    "president",
+    "examiner"
+   ],
+   "max_sessions_per_day": 3,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      6
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      1,
+      2,
+      3,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_026",
+   "domains": [
+    "IA"
+   ],
+   "eligible_roles": [
+    "president",
+    "examiner"
+   ],
+   "max_sessions_per_day": 3,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      2,
+      3
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      3
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      5
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      2,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      6
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      1
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_027",
+   "domains": [
+    "Genie_Logiciel",
+    "Securite"
+   ],
+   "eligible_roles": [
+    "president",
+    "examiner"
+   ],
+   "max_sessions_per_day": 5,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      1,
+      4,
+      6
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      6
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_028",
+   "domains": [
+    "Securite"
+   ],
+   "eligible_roles": [
+    "president"
+   ],
+   "max_sessions_per_day": 3,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      4
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      1,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher_029",
+   "domains": [
+    "IA",
+    "Securite"
+   ],
+   "eligible_roles": [
+    "president"
+   ],
+   "max_sessions_per_day": 3,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      6
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      1,
+      6
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      6
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "id": "room_001",
+   "max_sessions_per_day": 10,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "room_002",
+   "max_sessions_per_day": 5,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      2,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      1,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      1,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  }
+ ],
+ "students": [
+  {
+   "id": "student_001",
+   "domain": "IA",
+   "supervisor_id": "teacher_021",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      3
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      1,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_002",
+   "domain": "Reseaux",
+   "supervisor_id": "teacher_006",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_003",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_011",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 1,
+     "slots": [
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_004",
+   "domain": "Securite",
+   "supervisor_id": "teacher_020",
+   "eligible_final": false,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_005",
+   "domain": "Securite",
+   "supervisor_id": "teacher_008",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      6
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      1,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_006",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_015",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      2,
+      3,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_007",
+   "domain": "Reseaux",
+   "supervisor_id": "teacher_004",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_008",
+   "domain": "Reseaux",
+   "supervisor_id": "teacher_010",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      2,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_009",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_027",
+   "eligible_final": false,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_010",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_005",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_011",
+   "domain": "Reseaux",
+   "supervisor_id": "teacher_023",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_012",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_025",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      2
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_013",
+   "domain": "Reseaux",
+   "supervisor_id": "teacher_014",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_014",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_009",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      2
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_015",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_017",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      5
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      1,
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_016",
+   "domain": "Reseaux",
+   "supervisor_id": "teacher_022",
+   "eligible_final": false,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_017",
+   "domain": "Reseaux",
+   "supervisor_id": "teacher_013",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_018",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_024",
+   "eligible_final": false,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_019",
+   "domain": "Reseaux",
+   "supervisor_id": "teacher_003",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      6
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_020",
+   "domain": "Securite",
+   "supervisor_id": "teacher_029",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      6
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      6
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_021",
+   "domain": "Securite",
+   "supervisor_id": "teacher_028",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 1,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      5
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      1,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_022",
+   "domain": "Reseaux",
+   "supervisor_id": "teacher_014",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      4
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_023",
+   "domain": "Reseaux",
+   "supervisor_id": "teacher_023",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      1,
+      2,
+      3,
+      5
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_024",
+   "domain": "Securite",
+   "supervisor_id": "teacher_018",
+   "eligible_final": false,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      5
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_025",
+   "domain": "Securite",
+   "supervisor_id": "teacher_012",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_026",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_015",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_027",
+   "domain": "Securite",
+   "supervisor_id": "teacher_019",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      6
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_028",
+   "domain": "IA",
+   "supervisor_id": "teacher_001",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_029",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_009",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_030",
+   "domain": "Securite",
+   "supervisor_id": "teacher_012",
+   "eligible_final": false,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_031",
+   "domain": "IA",
+   "supervisor_id": "teacher_007",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 2,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_032",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_005",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 1,
+     "slots": [
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_033",
+   "domain": "Securite",
+   "supervisor_id": "teacher_028",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_034",
+   "domain": "Securite",
+   "supervisor_id": "teacher_018",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      1,
+      3,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_035",
+   "domain": "IA",
+   "supervisor_id": "teacher_026",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_036",
+   "domain": "IA",
+   "supervisor_id": "teacher_002",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 1,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      6
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_037",
+   "domain": "Securite",
+   "supervisor_id": "teacher_011",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_038",
+   "domain": "Securite",
+   "supervisor_id": "teacher_022",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      6
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_039",
+   "domain": "Securite",
+   "supervisor_id": "teacher_019",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_040",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_027",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      4,
+      5
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_041",
+   "domain": "Securite",
+   "supervisor_id": "teacher_029",
+   "eligible_final": false,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_042",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_025",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      1
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      5
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_043",
+   "domain": "Securite",
+   "supervisor_id": "teacher_008",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      2
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      1,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_044",
+   "domain": "Securite",
+   "supervisor_id": "teacher_020",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_045",
+   "domain": "IA",
+   "supervisor_id": "teacher_016",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_046",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_017",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_047",
+   "domain": "Securite",
+   "supervisor_id": "teacher_014",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_048",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_006",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      5
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_049",
+   "domain": "Securite",
+   "supervisor_id": "teacher_029",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      5
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_050",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_024",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      3
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_051",
+   "domain": "IA",
+   "supervisor_id": "teacher_007",
+   "eligible_final": false,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      2,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_052",
+   "domain": "IA",
+   "supervisor_id": "teacher_021",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      3
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_053",
+   "domain": "IA",
+   "supervisor_id": "teacher_001",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      1,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      2,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_054",
+   "domain": "IA",
+   "supervisor_id": "teacher_002",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_055",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_015",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      2
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_056",
+   "domain": "IA",
+   "supervisor_id": "teacher_026",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      3,
+      5
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_057",
+   "domain": "Reseaux",
+   "supervisor_id": "teacher_004",
+   "eligible_final": false,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_058",
+   "domain": "Securite",
+   "supervisor_id": "teacher_011",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      1
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      2,
+      3
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      3,
+      6
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_059",
+   "domain": "Securite",
+   "supervisor_id": "teacher_008",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      4,
+      6
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_060",
+   "domain": "Reseaux",
+   "supervisor_id": "teacher_003",
+   "eligible_final": false,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      5,
+      6
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_061",
+   "domain": "Securite",
+   "supervisor_id": "teacher_027",
+   "eligible_final": false,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      4
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      2
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_062",
+   "domain": "Reseaux",
+   "supervisor_id": "teacher_010",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      2,
+      3,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      5
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_063",
+   "domain": "Securite",
+   "supervisor_id": "teacher_028",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_064",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_009",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_065",
+   "domain": "Reseaux",
+   "supervisor_id": "teacher_013",
+   "eligible_final": false,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_066",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_005",
+   "eligible_final": false,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      1,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_067",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_017",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      5,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_068",
+   "domain": "Securite",
+   "supervisor_id": "teacher_019",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 1,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_069",
+   "domain": "Genie_Logiciel",
+   "supervisor_id": "teacher_023",
+   "eligible_final": false,
+   "availability": [
+    {
+     "day": 1,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      2,
+      3,
+      6
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_070",
+   "domain": "Reseaux",
+   "supervisor_id": "teacher_006",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_071",
+   "domain": "IA",
+   "supervisor_id": "teacher_016",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      4,
+      6
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_072",
+   "domain": "Securite",
+   "supervisor_id": "teacher_018",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      5,
+      6
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      2
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_073",
+   "domain": "Reseaux",
+   "supervisor_id": "teacher_010",
+   "eligible_final": false,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "day": 1,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      4,
+      5
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_074",
+   "domain": "IA",
+   "supervisor_id": "teacher_026",
+   "eligible_final": true,
+   "availability": [
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      2,
+      3
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 11,
+     "slots": [
+      4,
+      5,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "student_075",
+   "domain": "Securite",
+   "supervisor_id": "teacher_012",
+   "eligible_final": false,
+   "availability": [
+    {
+     "day": 0,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 2,
+     "slots": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "day": 3,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 4,
+     "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 5,
+     "slots": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "day": 6,
+     "slots": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 7,
+     "slots": [
+      0,
+      3,
+      6
+     ]
+    },
+    {
+     "day": 8,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 9,
+     "slots": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "day": 10,
+     "slots": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  }
+ ]
+}

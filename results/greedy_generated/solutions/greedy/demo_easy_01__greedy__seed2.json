@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0",
+  "instance_id": "demo_easy_01",
+  "sessions": [
+    {
+      "student_id": "student_005",
+      "phase": "predefence",
+      "day": 0,
+      "slot": 2,
+      "room_id": null,
+      "president_id": "teacher_003",
+      "examiner_id": "teacher_005"
+    },
+    {
+      "student_id": "student_002",
+      "phase": "predefence",
+      "day": 0,
+      "slot": 3,
+      "room_id": null,
+      "president_id": "teacher_003",
+      "examiner_id": "teacher_005"
+    },
+    {
+      "student_id": "student_003",
+      "phase": "predefence",
+      "day": 0,
+      "slot": 4,
+      "room_id": null,
+      "president_id": "teacher_003",
+      "examiner_id": "teacher_005"
+    },
+    {
+      "student_id": "student_001",
+      "phase": "predefence",
+      "day": 1,
+      "slot": 0,
+      "room_id": null,
+      "president_id": "teacher_006",
+      "examiner_id": "teacher_001"
+    },
+    {
+      "student_id": "student_004",
+      "phase": "predefence",
+      "day": 1,
+      "slot": 1,
+      "room_id": null,
+      "president_id": "teacher_006",
+      "examiner_id": "teacher_001"
+    },
+    {
+      "student_id": "student_003",
+      "phase": "final",
+      "day": 3,
+      "slot": 2,
+      "room_id": "room_001",
+      "president_id": "teacher_003",
+      "examiner_id": "teacher_005"
+    },
+    {
+      "student_id": "student_002",
+      "phase": "final",
+      "day": 3,
+      "slot": 3,
+      "room_id": "room_001",
+      "president_id": "teacher_003",
+      "examiner_id": "teacher_005"
+    },
+    {
+      "student_id": "student_001",
+      "phase": "final",
+      "day": 4,
+      "slot": 1,
+      "room_id": "room_002",
+      "president_id": "teacher_006",
+      "examiner_id": "teacher_001"
+    },
+    {
+      "student_id": "student_004",
+      "phase": "final",
+      "day": 4,
+      "slot": 2,
+      "room_id": "room_002",
+      "president_id": "teacher_006",
+      "examiner_id": "teacher_001"
+    }
+  ]
+}
